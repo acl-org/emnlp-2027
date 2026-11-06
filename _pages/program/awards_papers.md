@@ -184,3 +184,16 @@ toc_sticky: true
 
 2. **WonderEcon: An Interactive LLM-Agent System for Simulating Economies**<br>
  _Jing Qian, Boyu Liu, Wenyuan Gu, Hang Ruan, Cheng Huo, Junjie Yang, Mingyu Deng, Jiale Han, Benyou Wang_
+
+---
+
+## Best Industry Track Papers
+
+1. **ForensicBench: Evaluating Agentic LLMs on Journal-Entry Fraud Detection**<br>
+ _Guy Stéphane Waffo Dzuyo, Gaël Guibon, Christophe Cerisara and Luis Belmar Letelier_
+
+2. **AutoGraphQL: A Bring-Your-Own-Schema Framework for Adapting Open-Weight LLMs to GraphQL APIs**<br>
+ _Keya Battu, Parth Mehta, Harikrishnan Balagopal and Manish Kesarwani_
+
+3. **Deploying LLM Agents for Auditable Complaint Investigation in Banking (Runner-Up)**<br>
+ _John Hartley, Conor Brian Hamill, Azam Din, Fayz Siddiqui, Kingsley Nketia Acheampong, Greig A Cowan and Raad Khraishi_
