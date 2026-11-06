@@ -21,6 +21,8 @@ The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2
 .news-table { font-size: .9em; table-layout: fixed; }
 .news-table tr td:nth-child(1) { font-weight: bold; width: 10em; }
 </style>
+| Nov. 6, 2026 | [Best Paper awards](https://2026.emnlp.org/program/awards_papers/) announced
+| Nov. 6, 2026 | Outstanding [Senior Area Chairs](https://2026.emnlp.org/program/awards_sacs/), [Area Chairs](https://2026.emnlp.org/program/awards_acs/), and [Reviewers](https://2026.emnlp.org/program/awards_reviewers/) announced
 | Sep. 26, 2026 | [Call for Birds-of-a-Feather and Affinity Group Events](https://2026.emnlp.org/calls/bof/) is out!
 | Sep. 2, 2026 | Don't miss out: [Final call for sponsorships (Sep 15)](https://2026.emnlp.org/sponsors)
 | Aug. 28, 2026 | Blog post: [Statement on the Paper Integrity Policy](https://2026.emnlp.org/statement-on-the-paper-integrity-policy/)
