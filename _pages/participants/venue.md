@@ -4,6 +4,7 @@ excerpt: Venue & Travel
 permalink: /venue/
 toc: True
 toc_sticky: True
+sitemap: false
 ---
 
 **Daylight saving time ends on Sunday, October 25, 2026.**<br>

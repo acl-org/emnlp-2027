@@ -5,6 +5,7 @@ excerpt: "EMNLP 2025 Senior Area Chairs."
 permalink: /organization/program/
 sidebar:
   nav: "committees"
+sitemap: false
 ---
 
 ### Under construction ...

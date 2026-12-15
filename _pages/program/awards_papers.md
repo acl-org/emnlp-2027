@@ -6,6 +6,7 @@ sidebar:
   nav: "program"
 toc: true
 toc_sticky: true
+sitemap: false
 ---
 
 1. **DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering**<br>

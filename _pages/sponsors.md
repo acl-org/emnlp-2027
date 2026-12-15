@@ -129,6 +129,8 @@ di_ally:
     alt: Apple
     title: Apple
     padding_horizontal: 30px
+sitemap: false
+sitemap: false
 ---
 
 EMNLP 2026 extends its deepest gratitude to all its sponsors. The conference could not take place without the invaluable support provided by these generous organizations. We sincerely thank them for their continued commitment to the NLP/CL community.

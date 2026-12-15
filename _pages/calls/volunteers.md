@@ -4,6 +4,7 @@ layout: single
 permalink: /calls/volunteers/
 sidebar: 
     nav: "calls"
+sitemap: false
 ---
 
 A limited number of student volunteers are needed for the success of EMNLP 2026\. Both online and in-person event volunteers are needed.

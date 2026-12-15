@@ -8,6 +8,7 @@ toc_sticky: true
 toc_icon: "cog" 
 sidebar: 
     nav: program
+sitemap: false
 ---
 
 We are delighted to announce that the esteemed speakers listed below have graciously accepted our invitation to deliver keynote speeches at the main conference of EMNLP 2026:

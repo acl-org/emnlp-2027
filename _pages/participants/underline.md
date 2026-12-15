@@ -7,6 +7,7 @@ sidebar:
   nav: "travel"
 toc: True
 toc_sticky: True
+sitemap: false
 ---
 
 ## Whova App - now live!

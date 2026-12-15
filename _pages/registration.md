@@ -5,6 +5,7 @@ permalink: /registration/
 sidebar: False
 toc: True
 toc_sticky: True
+sitemap: false
 ---
 
 EMNLP 26 Registration Fees and policies are listed below. Registration is now open. Register [here](https://acl.swoogo.com/2026emnlp).

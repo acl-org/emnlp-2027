@@ -7,6 +7,7 @@ sidebar:
 toc: true
 toc_sticky: true
 toc_icon: "cog"
+sitemap: false
 ---
 
 The EMNLP 2026 System Demonstration Program Committee invites proposals for the Demonstrations Program. Demonstrations may range from early research prototypes to mature production-ready systems. Publicly available open-source or open-access systems are of special interest. We additionally strongly encourage demonstrations of industrial systems that are technologically innovative given the current state of the art of theory and applied research in natural language processing.

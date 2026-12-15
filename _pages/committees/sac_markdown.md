@@ -1,3 +1,7 @@
+---
+sitemap: false
+---
+
 ### AI/LLM Agents
 
 {% include committee-member.html

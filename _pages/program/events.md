@@ -7,6 +7,7 @@ sidebar:
     nav: "program"
 toc: true
 toc_sticky: false
+sitemap: false
 ---
 
 ## Event Details

@@ -8,6 +8,7 @@ toc_sticky: true
 toc_icon: "cog" 
 sidebar: 
     nav: program
+sitemap: false
 ---
 
 To learn more about each workshop, including schedule & times, visit the workshop website via hyperlink on each workshop's name.

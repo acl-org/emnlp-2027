@@ -7,6 +7,7 @@ sidebar:
     nav: "program"
 toc: false
 toc_sticky: false
+sitemap: false
 ---
 
 **ChatDev 2.0: A No-Code Multi-Agent Platform for Developing Everything**<br>

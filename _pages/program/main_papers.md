@@ -7,6 +7,7 @@ sidebar:
     nav: "program"
 toc: false
 toc_sticky: false
+sitemap: false
 ---
 
 **DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia**<br>

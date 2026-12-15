@@ -8,6 +8,7 @@ toc_sticky: true
 toc_icon: "cog" 
 sidebar: 
     nav: program
+sitemap: false
 ---
 
 ## New Missions in NLP Research

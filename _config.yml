@@ -17,22 +17,22 @@ livereload: true
 
 # Site Settings
 locale                   : "en-US"
-title                    : "EMNLP 2026"
+title                    : "EMNLP 2027"
 title_separator          : "-"
 name                     : "emnlp"
-description              : "Official website for the 2026 Conference on Empirical Methods in Natural Language Processing"
-url                      : "https://2026.emnlp.org" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : "Official website for the 2027 Conference on Empirical Methods in Natural Language Processing"
+url                      : "https://2027.emnlp.org" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : #"naacl-org/naacl-2021-website" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : "/assets/images/logos/emnlp_2026_logo_v1.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo                     : "/assets/images/acl-plain-logo.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : "          " # overrides the website title displayed in the masthead, use " " for no title
 breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
 comments:
   provider               : "disqus"
   disqus:
-    shortname            : "emnlp2026"
+    shortname            : "emnlp2027"
 reCaptcha:
   siteKey                :
   secret                 :
@@ -59,7 +59,7 @@ naver_site_verification  :
 twitter:
   username               : emnlpmeeting
 facebook:
-  username               : emnlp2026
+  username               : emnlp2027
   app_id                 :
   publisher              :
 og_image                 : # Open Graph/Twitter default site image
@@ -119,7 +119,7 @@ footer:
     #   url: https://facebook.com/
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: https://github.com/acl-org/emnlp-2026/
+      url: https://github.com/acl-org/emnlp-2027/
       #url: https://github.com/FreedomIntelligence/FreedomIntelligence.github.io
     # - label: "GitLab"
     #   icon: "fab fa-fw fa-gitlab"

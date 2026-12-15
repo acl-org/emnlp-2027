@@ -6,6 +6,7 @@ sidebar:
     nav: "calls"
 toc: true
 toc_sticky: true
+sitemap: false
 ---
 
 Applicants should fill out [https://forms.gle/LLdF5KLw2jkZpauX9](https://forms.gle/LLdF5KLw2jkZpauX9) before **7th September 2026, 11:59 PM (AoE)**.

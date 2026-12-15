@@ -4,20 +4,20 @@ main:
   - title: "Calls"
     url: /calls/main_conference_papers/
 
-  - title: "Program"
-    url: /program/
+  # - title: "Program"
+  #   url: /program/
 
-  - title: "Registration"
-    url: /registration/
+  # - title: "Registration"
+  #   url: /registration/
 
-  - title: "Participants Info"
-    url: /visa/
+  # - title: "Participants Info"
+  #   url: /visa/
 
-  - title: "Venue & Travel"
-    url: /venue/
+  # - title: "Venue & Travel"
+  #   url: /venue/
 
-  - title: "Sponsors"
-    url: /sponsors/
+  # - title: "Sponsors"
+  #   url: /sponsors/
 
   - title: "Committees"
     url: /organization/
@@ -46,76 +46,76 @@ main:
 calls:
   - title: "Call for"
     children:
-      #- title: "Diversity & Inclusion Subsidies"
-      #  url: /calls/subsidies/
+#       #- title: "Diversity & Inclusion Subsidies"
+#       #  url: /calls/subsidies/
       - title: "Main Conference Papers"
         url: /calls/main_conference_papers/
-      - title: "Tutorials"
-        url: /calls/tutorials/      
-      - title: "System Demonstration"
-        url: /calls/demos/
-      - title: "Industry Track"
-        url: /calls/industry_track/
-      - title: "Workshops"
-        url: /calls/workshops/
-      - title: "Volunteers"
-        url: /calls/volunteers/
-      - title: "Call for Birds-of-a-Feather and Affinity Group Events"
-        url: /calls/bof/
-      - title: "Diversity and Inclusion Subsidies"
-        url: /calls/subsidies/
-      # - title: "Virtual Registration Subsidies"
-      #   url: /calls/virtual_subsidies/
+#       - title: "Tutorials"
+#         url: /calls/tutorials/      
+#       - title: "System Demonstration"
+#         url: /calls/demos/
+#       - title: "Industry Track"
+#         url: /calls/industry_track/
+#       - title: "Workshops"
+#         url: /calls/workshops/
+#       - title: "Volunteers"
+#         url: /calls/volunteers/
+#       - title: "Call for Birds-of-a-Feather and Affinity Group Events"
+#         url: /calls/bof/
+#       - title: "Diversity and Inclusion Subsidies"
+#         url: /calls/subsidies/
+#       # - title: "Virtual Registration Subsidies"
+#       #   url: /calls/virtual_subsidies/
 
-program:
-  - title: Programs
-    children:
-      - title: "Conference Overview"
-        url: /program/
-      - title: "Tutorials"
-        url: /program/tutorials/
-      - title: "Workshops"
-        url: /program/workshops/
-      - title: "Industry Track"
-        url: /program/industry/
-  - title: Accepted
-    children:
-      - title: "Main Conference Papers"
-        url: /program/main_papers/
-      - title: "Findings Papers"
-        url: /program/find_papers/
-      - title: "System Demonstrations Papers"
-        url: /program/demo_papers/
-      - title: "Industry Track Papers"
-        url: /program/ind_papers/
-      - title: "CL Papers"
-        url: /program/cl_papers/
-      - title: "TACL Papers"
-        url: /program/tacl_papers/
+# program:
+#   - title: Programs
+#     children:
+#       - title: "Conference Overview"
+#         url: /program/
+#       - title: "Tutorials"
+#         url: /program/tutorials/
+#       - title: "Workshops"
+#         url: /program/workshops/
+#       - title: "Industry Track"
+#         url: /program/industry/
+#   - title: Accepted
+#     children:
+#       - title: "Main Conference Papers"
+#         url: /program/main_papers/
+#       - title: "Findings Papers"
+#         url: /program/find_papers/
+#       - title: "System Demonstrations Papers"
+#         url: /program/demo_papers/
+#       - title: "Industry Track Papers"
+#         url: /program/ind_papers/
+#       - title: "CL Papers"
+#         url: /program/cl_papers/
+#       - title: "TACL Papers"
+#         url: /program/tacl_papers/
 
-  - title: Events
-    children:
-      - title: "Keynotes"
-        url: /program/keynotes/
-      - title: "Panel"
-        url: /program/panel/
-      - title: "Birds of a Feather"
-        url: /program/bof/
-      - title: "Welcome Reception"
-        url: /program/welcome_reception/
-      - title: "Social Event"
-        url: /program/events/
+#   - title: Events
+#     children:
+#       - title: "Keynotes"
+#         url: /program/keynotes/
+#       - title: "Panel"
+#         url: /program/panel/
+#       - title: "Birds of a Feather"
+#         url: /program/bof/
+#       - title: "Welcome Reception"
+#         url: /program/welcome_reception/
+#       - title: "Social Event"
+#         url: /program/events/
 
-  - title: Awards
-    children:
-      - title: "Best Paper"
-        url: /program/awards_papers/
-      - title: "Outstanding Reviewers"
-        url: /program/awards_reviewers/
-      - title: "Outstanding Area Chairs"
-        url: /program/awards_acs/
-      - title: "Outstanding Senior Area Chairs"
-        url: /program/awards_sacs/
+#   - title: Awards
+#     children:
+#       - title: "Best Paper"
+#         url: /program/awards_papers/
+#       - title: "Outstanding Reviewers"
+#         url: /program/awards_reviewers/
+#       - title: "Outstanding Area Chairs"
+#         url: /program/awards_acs/
+#       - title: "Outstanding Senior Area Chairs"
+#         url: /program/awards_sacs/
 
 committees:
   - title: Committees
@@ -125,17 +125,17 @@ committees:
       # - title: "Senior Area Chairs"
       #   url: /organization/program/
 
-visa:
-  - title: "Information for"
-    children:
-      - title: "Visa"
-        url: /visa/
-      - title: "Poster Printing"
-        url: /poster-printing/
-      - title: "Whova Event App"
-        url: /whova/
-      # - title: "About Suzhou"
-      #   url: /about-suzhou/
+# visa:
+#   - title: "Information for"
+#     children:
+#       - title: "Visa"
+#         url: /visa/
+#       - title: "Poster Printing"
+#         url: /poster-printing/
+#       - title: "Whova Event App"
+#         url: /whova/
+#       # - title: "About Suzhou"
+#       #   url: /about-suzhou/
 
 
 
