@@ -10,7 +10,7 @@ toc_sticky: true
 toc_icon: "cog"
 ---
 
-Access the digital conference handbook [Here](https://drive.google.com/file/d/1UGPjD7jPfax0RVaZPcb1gZhCUhK4v3ti/view?usp=drive_link).
+<!-- Access the digital conference handbook [Here](https://drive.google.com/file/d/1UGPjD7jPfax0RVaZPcb1gZhCUhK4v3ti/view?usp=drive_link).
 
 For the detailed program, please check [here](https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490). 
 
@@ -115,4 +115,4 @@ See [Workshops](https://2026.emnlp.org/program/workshops/) and [Tutorial](https:
 | 12:30 | 14:00 | Lunch Break |
 | 14:00 | 15:30 | Session 3 |
 | 15:30 | 16:00 | Coffee Break |
-| 16:00 | 17:30 | Session 4 |
+| 16:00 | 17:30 | Session 4 | -->

@@ -7,7 +7,7 @@ toc: True
 toc_sticky: True
 ---
 
-EMNLP 26 Registration Fees and policies are listed below. Registration is now open. Register [here](https://acl.swoogo.com/2026emnlp).
+<!-- EMNLP 26 Registration Fees and policies are listed below. Registration is now open. Register [here](https://acl.swoogo.com/2026emnlp).
 
 Welcome to the registration page for the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), taking place October 24–29, 2026, in Budapest, Hungary.
 
@@ -297,4 +297,4 @@ ACL reserves the right to take appropriate action, including:
 
 Conference sessions, meetings, networking events, and other conference activities may be photographed, audio recorded, video recorded, or livestreamed for conference-related purposes.
 
-By attending EMNLP 2026, you acknowledge that your image, voice, or likeness may appear in conference recordings, livestreams, promotional materials, or future conference publications.
+By attending EMNLP 2026, you acknowledge that your image, voice, or likeness may appear in conference recordings, livestreams, promotional materials, or future conference publications. -->

@@ -10,7 +10,7 @@ toc_sticky: true
 toc_icon: "cog"
 ---
 
-## Industry Program
+<!-- ## Industry Program
 
 ### Sunday, October 25, 2026
 
@@ -74,4 +74,4 @@ Her foundational contributions to conversational AI and machine learning have be
 
 **Participants:** Verena Rieser, Mohit Bansal, Shahram Khadivi, Yashar Mehdad 
 
-**Context:** Large language models are rapidly evolving from systems that generate responses into agents that pursue goals, use tools, maintain memory, interact with people and other agents, and act across extended periods of time. Yet greater agency brings more than greater capability: it introduces new questions about reliability, control, accountability, values, and the appropriate division of labour between humans and machines. An agent may succeed on a benchmark while failing under changing, ambiguous, or adversarial real-world conditions; it may complete a task while violating the user’s underlying intent; and it may appear collaborative while manipulating beliefs or merely agreeing with its user. This panel brings together perspectives from research and industry to examine what meaningful progress in AI agents should look like, how it should be evaluated, and what technical, institutional, and societal foundations are needed before increasingly autonomous agents can be deployed responsibly at scale.
+**Context:** Large language models are rapidly evolving from systems that generate responses into agents that pursue goals, use tools, maintain memory, interact with people and other agents, and act across extended periods of time. Yet greater agency brings more than greater capability: it introduces new questions about reliability, control, accountability, values, and the appropriate division of labour between humans and machines. An agent may succeed on a benchmark while failing under changing, ambiguous, or adversarial real-world conditions; it may complete a task while violating the user’s underlying intent; and it may appear collaborative while manipulating beliefs or merely agreeing with its user. This panel brings together perspectives from research and industry to examine what meaningful progress in AI agents should look like, how it should be evaluated, and what technical, institutional, and societal foundations are needed before increasingly autonomous agents can be deployed responsibly at scale. -->

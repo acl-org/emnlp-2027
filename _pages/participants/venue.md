@@ -6,7 +6,7 @@ toc: True
 toc_sticky: True
 ---
 
-**Daylight saving time ends on Sunday, October 25, 2026.**<br>
+<!-- **Daylight saving time ends on Sunday, October 25, 2026.**<br>
 Time change:  At 3:00:00 am, clocks are turned backward 1 hour to 2:00:00 am.
 
 # Venue & Travel
@@ -381,4 +381,4 @@ Budapest also has a strong fine-dining and Michelin scene if you want a standout
 
 - **112:** single EU emergency number (police, ambulance, fire).
 - **Pharmacy:** *gyógyszertár* / *patika*; some are open 24 hours (e.g. near Teréz körút). Look for a green cross sign.
-- If medical assistance is needed at the conference, please contact a volunteer or staff member.
+- If medical assistance is needed at the conference, please contact a volunteer or staff member. -->
