@@ -7,7 +7,6 @@ sidebar:
 toc: true
 toc_sticky: true
 toc_icon: "cog"
-sitemap: false
 ---
 
 Applicants should fill out the [BoF/Affinity Application Form](https://forms.cloud.microsoft/pages/responsepage.aspx?id=d3Ulb4YRP066isnpi8DR9h6Tx9vlxUhDpG5EP7GUezRURFpDMEwzV1dGRUVJWkw4TUgyTU5ZMFZRQS4u&route=shorturl) before 02 October, 2026 11:59pm (AoE). Please read the information carefully to help you fill in the form.

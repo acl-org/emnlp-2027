@@ -7,7 +7,6 @@ sidebar:
     nav: "program"
 toc: false
 toc_sticky: false
-sitemap: false
 ---
 
 **REAL Sampling: Boosting Factuality and Diversity of Open-Ended Generation by Extrapolating the Entropy of an Infinitely Large LM**<br>

@@ -8,7 +8,6 @@ toc_sticky: true
 toc_icon: "cog" 
 sidebar: 
     nav: program
-sitemap: false
 ---
 
 ## Morning: 9:00–12:30

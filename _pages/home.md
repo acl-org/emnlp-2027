@@ -4,8 +4,7 @@ layout: splash
 permalink: /
 header:
   caption: ""
-excerpt: "EMNLP 2027"
-sitemap: true
+excerpt: "November 2 &ndash;7<br>Barceló Maya Riviera"
 ---
 
 ## Welcome!

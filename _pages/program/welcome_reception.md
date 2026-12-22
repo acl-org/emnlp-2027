@@ -8,7 +8,6 @@ toc_sticky: true
 toc_icon: "cog" 
 sidebar: 
     nav: program
-sitemap: false
 ---
 ## Event Details
 

@@ -7,7 +7,6 @@ sidebar: false
 read_time: false
 share: true
 comments: false
-sitemap: false
 ---
 
 {% for post in site.posts %}

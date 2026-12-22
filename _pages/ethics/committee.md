@@ -7,7 +7,6 @@ sidebar:
 toc: false
 toc_sticky: true
 toc_icon: "cog"
-sitemap: false
 ---
 
 Coming soon!

@@ -7,7 +7,6 @@ sidebar:
   nav: "visa"
 toc: True
 toc_sticky: True
-sitemap: false
 ---
 
 Poster printing services will be provided by Hungexpo's in-house provider, Expo Dekor Kft.

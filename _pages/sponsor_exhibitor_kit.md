@@ -5,7 +5,6 @@ permalink: /exhibitors_kit/
 sidebar: False
 toc: True
 toc_sticky: True
-sitemap: false
 ---
 
 ## Introduction

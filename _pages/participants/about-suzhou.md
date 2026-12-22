@@ -7,7 +7,6 @@ sidebar:
   nav: "travel"
 toc: True
 toc_sticky: True
-sitemap: false
 ---
 
 Suzhou is a historical and cultural city in Jiangsu Province, China, located in the Yangtze River Delta, about 100 kilometers from Shanghai. With over 2,500 years of history, Suzhou is known as the "Venice of the East" for its classical gardens, water town characteristics, and silk culture. It is recognized by UNESCO as a "World Heritage City," with nine classical gardens listed as World Cultural Heritage sites.

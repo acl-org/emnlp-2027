@@ -7,7 +7,6 @@ sidebar:
     nav: "program"
 toc: false
 toc_sticky: false
-sitemap: false
 ---
 
 **Beyond Offline A/B Testing: Context-Aware Agent Simulation for Recommender System Evaluation**<br>

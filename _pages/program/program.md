@@ -8,7 +8,6 @@ sidebar:
 toc: true
 toc_sticky: true
 toc_icon: "cog"
-sitemap: false
 ---
 
 Access the digital conference handbook [Here](https://drive.google.com/file/d/1UGPjD7jPfax0RVaZPcb1gZhCUhK4v3ti/view?usp=drive_link).

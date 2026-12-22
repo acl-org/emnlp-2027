@@ -8,7 +8,6 @@ sidebar:
 toc: true
 toc_sticky: true
 toc_icon: "cog"
-sitemap: false
 ---
 
 ## Industry Program
